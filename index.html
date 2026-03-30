@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MPEN & ECEN Exam Timetable</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        padding: 20px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    .btn {
+        display: block;
+        margin: 10px auto 20px;
+        padding: 10px 20px;
+        background: #28a745;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+    .btn:hover {
+        background: #218838;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+        padding: 10px;
+        border: 1px solid #ddd;
+        text-align: center;
+    }
+
+    th {
+        background: #007BFF;
+        color: white;
+    }
+
+    tr:nth-child(even) {
+        background: #f2f2f2;
+    }
+
+    .morning {
+        background-color: #e3f2fd;
+    }
+
+    .afternoon {
+        background-color: #fff3cd;
+    }
+
+    @media print {
+        .btn {
+            display: none;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<h2>MPEN & ECEN Exam Timetable (April 2026)</h2>
+
+<button class="btn" onclick="savePDF()">Save as PDF</button>
+
+<table>
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Unit Code</th>
+            <th>Unit Title</th>
+            <th>Venue</th>
+            <th>Invigilators</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        <!-- MPEN Units -->
+        <tr class="morning">
+            <td>14/04/2026</td>
+            <td>9:00 AM - 12:30 PM</td>
+            <td>MPEN 425</td>
+            <td>Production Planning</td>
+            <td>BS 15</td>
+            <td>Omenda, Ogolla</td>
+        </tr>
+
+        <tr class="morning">
+            <td>17/04/2026</td>
+            <td>9:00 AM - 12:30 PM</td>
+            <td>MPEN 429</td>
+            <td>Foundry Technology</td>
+            <td>BS 13</td>
+            <td>Omenda, Ogolla</td>
+        </tr>
+
+        <tr class="morning">
+            <td>20/04/2026</td>
+            <td>9:00 AM - 12:30 PM</td>
+            <td>MPEN 426</td>
+            <td>Jig and Fixture Design</td>
+            <td>BS 19</td>
+            <td>Kisang, Kiptoo</td>
+        </tr>
+
+        <tr class="afternoon">
+            <td>22/04/2026</td>
+            <td>2:00 PM - 5:00 PM</td>
+            <td>MPEN 421</td>
+            <td>Design of Machine Elements II</td>
+            <td>BS 16</td>
+            <td>Nyangao, Ogolla</td>
+        </tr>
+
+        <tr class="morning">
+            <td>23/04/2026</td>
+            <td>9:00 AM - 12:30 PM</td>
+            <td>MPEN 422</td>
+            <td>Plasticity</td>
+            <td>BS 15</td>
+            <td>Koech, Tarus</td>
+        </tr>
+
+        <tr class="morning">
+            <td>24/04/2026</td>
+            <td>9:00 AM - 12:30 PM</td>
+            <td>MPEN 428</td>
+            <td>Automotive Engineering II</td>
+            <td>BS 12</td>
+            <td>Kibet, Tarus</td>
+        </tr>
+
+        <!-- ECEN Units -->
+        <tr class="afternoon">
+            <td>14/04/2026</td>
+            <td>2:00 PM - 5:00 PM</td>
+            <td>ECEN 424</td>
+            <td>Drinking Water Supply</td>
+            <td>ED13</td>
+            <td>Matuku, Anna</td>
+        </tr>
+
+        <tr class="afternoon">
+            <td>14/04/2026</td>
+            <td>2:00 PM - 5:00 PM</td>
+            <td>ECEN 427</td>
+            <td>Instrumentation</td>
+            <td>D9 12</td>
+            <td>Wekesa, Seeren</td>
+        </tr>
+
+    </tbody>
+</table>
+
+<script>
+function savePDF() {
+    window.print();
+}
+</script>
+
+</body>
+</html>
